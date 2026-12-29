@@ -1,0 +1,7 @@
+/* Personal overview page: reuses the Cubalance stylesheet (cubalance/assets/css/style.css), adds a few bits. */
+.home-hero{padding:48px 0 12px;text-align:center}
+.home-hero img.avatar{width:150px;height:auto;margin:0 auto 10px;display:block}
+.game-card{display:flex;flex-direction:column;gap:14px}
+.game-card .cover{border:var(--outline);border-radius:14px;width:100%;height:auto;display:block}
+.game-card .btn-row{margin-top:auto}
+.link-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}

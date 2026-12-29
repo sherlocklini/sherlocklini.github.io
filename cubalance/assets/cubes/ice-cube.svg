@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="250"
+   height="225"
+   viewBox="0 0 250 225"
+   version="1.1"
+   id="svg5"
+   sodipodi:docname="IceCube.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview5"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.4085567"
+     inkscape:cx="196.6552"
+     inkscape:cy="172.51702"
+     inkscape:window-width="2560"
+     inkscape:window-height="1412"
+     inkscape:window-x="2552"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <linearGradient
+       id="ig"
+       x1="0"
+       y1="0"
+       x2="0"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#e6fbff"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#8fd8f7"
+         id="stop2" />
+    </linearGradient>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath5">
+      <g
+         id="g6">
+        <rect
+           x="3"
+           y="3"
+           width="244"
+           height="219"
+           rx="30"
+           ry="30"
+           id="rect5" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath6">
+      <g
+         id="g7">
+        <rect
+           x="3"
+           y="3"
+           width="244"
+           height="219"
+           rx="30"
+           ry="30"
+           id="rect6" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath7">
+      <g
+         id="g8">
+        <rect
+           x="3"
+           y="3"
+           width="244"
+           height="219"
+           rx="30"
+           ry="30"
+           id="rect7" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath8">
+      <g
+         id="g9">
+        <rect
+           x="3"
+           y="3"
+           width="244"
+           height="219"
+           rx="30"
+           ry="30"
+           id="rect8" />
+      </g>
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath12">
+      <g
+         inkscape:label="Clip"
+         id="use12">
+        <polygon
+           points="3,225 3,150 90,100 130,140 60,225 "
+           fill="#ffffff"
+           fill-opacity="0.35"
+           id="polygon13"
+           clip-path="url(#clipPath8)" />
+      </g>
+    </clipPath>
+  </defs>
+  <path
+     style="fill:#ffffff;fill-opacity:0.35;stroke:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 130,140 90,100 3,150 v 42 c 1.0736844,20.99688 14.540722,29.26291 35.337115,30 h 24.133473 z"
+     id="path12"
+     sodipodi:nodetypes="ccccccc" />
+  <rect
+     x="3"
+     y="3"
+     width="244"
+     height="219"
+     rx="30"
+     ry="30"
+     fill="none"
+     stroke="#000000"
+     stroke-width="5"
+     stroke-linejoin="round"
+     id="rect4"
+     style="fill:#b2f6ff;fill-opacity:1" />
+  <path
+     style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="M 247,88.5 190,60 140,3"
+     id="path5" />
+  <path
+     style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="M 65,220.5 130,140 90,100 3,150"
+     id="path5-3"
+     sodipodi:nodetypes="ccc" />
+  <path
+     style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="M 247,167.75 210,140 152.11765,222"
+     id="path5-9"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:#ffffff;fill-opacity:0.26395175;stroke:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 130,140 90,100 3,150 v 42 c 1.016531,11.83594 3.131065,23.43212 28.451677,29.96111 l 31.018911,0.0389 z"
+     id="path13"
+     sodipodi:nodetypes="ccccccc" />
+  <path
+     style="fill:#ffffff;fill-opacity:0.72699851;stroke:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 152.11765,222 210,140 l 37,27.75 c 0,0 4.67112,37.88018 -8.7675,45.4825 -25.25433,14.28655 -87.14537,7.41897 -86.11485,8.7675 z"
+     id="path14"
+     sodipodi:nodetypes="cccsc" />
+  <path
+     style="fill:#ffffff;fill-opacity:0.35;stroke:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="m 190,60 57,28.5 V 33 C 242.21062,6.008078 229.00365,5.09587 216.17873,3 H 140 Z"
+     id="path15"
+     sodipodi:nodetypes="cccccc" />
+  <rect
+     x="3"
+     y="3"
+     width="244"
+     height="219"
+     rx="30"
+     ry="30"
+     fill="none"
+     stroke="#000000"
+     stroke-width="5"
+     stroke-linejoin="round"
+     id="rect4-9"
+     style="fill:none;fill-opacity:1" />
+  <path
+     style="fill:none;fill-opacity:0.35;stroke:#ffffff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 130,140 190,60"
+     id="path16" />
+</svg>
