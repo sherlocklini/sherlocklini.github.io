@@ -311,3 +311,12 @@ body { overflow-x: clip; }
 .shot.missing > img, .shot.missing .dl { display: none; }
 .shot.missing .ph-inline { display: flex; }
 .asset .thumb img[src$=".gif"] { background: var(--lav-1); }
+
+/* Bar linking back to the Sherlocklini Games home page (the Cubalance site is part of it) */
+.home-bar { background: var(--ink); color: #efedd8; font-size: 14px; font-weight: 700; }
+.home-bar-in { max-width: var(--maxw); margin: 0 auto; padding: 6px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.home-bar a { color: #efedd8; text-decoration: none; }
+.home-bar a:hover { color: #ee9838; }
+.home-back { display: inline-flex; align-items: center; gap: 8px; }
+.home-back img { height: 22px; width: auto; background: #efedd8; border-radius: 6px; padding: 1px 3px; }
+.home-bar-links { display: flex; gap: 16px; }

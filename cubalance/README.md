@@ -1,5 +1,5 @@
 # Cubalance website
-Static site (no build step). Copy everything in this folder into the root of the `sherlocklini.github.io` repo (replace the old files) and push. The Cubalance site lives in `cubalance/` and is served at https://sherlocklini.github.io/cubalance/ ; the personal overview page is the root `index.html`.
+Part of the Sherlocklini Games site: copy this folder to `cubalance/` in the `sherlocklini.github.io` repo (see the README in the repo root). Legal pages live on the main site.
 - `index.html` Home, `wiki/` game wiki, `press/` press kit, `feedback.html`, `privacy.html`, `imprint.html`
 - Feedback uses the same Formspree form id as sherlocklini.github.io (`xaqzobno`), tagged "Cubalance website feedback".
 - Gameplay GIFs live in `assets/footage/<name>.gif` (e.g. `mine.gif`); a dashed placeholder shows until the file exists.
