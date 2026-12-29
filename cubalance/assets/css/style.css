@@ -2,6 +2,7 @@
    Cubalance website - styled after the game's Cloudland look:
    sky-blue world, white cubes with thick outlines, lavender logo colors.
    ========================================================== */
+@font-face { font-family: 'Kingthings'; src: url('../fonts/Kingthings-Clarity.ttf') format('truetype'); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: 'Kanit'; src: url('../fonts/Kanit-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
 @font-face { font-family: 'Kanit'; src: url('../fonts/Kanit-Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
 @font-face { font-family: 'Kanit'; src: url('../fonts/Kanit-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
@@ -94,7 +95,7 @@ main { position: relative; z-index: 1; flex: 1; width: 100%; }
 .page-title { padding: 38px 0 6px; }
 .page-title .crumbs { font-size: .9rem; margin-bottom: 8px; }
 .page-title .crumbs a { color: var(--ink); background: rgba(255,255,255,.75); border-radius: 999px; padding: 2px 12px; text-decoration: none; border: 2px solid var(--ink); }
-.page-title h1 { color: #fff; text-shadow: 0 4px 0 var(--ink), 3px 3px 0 var(--ink), -3px 3px 0 var(--ink), 3px -3px 0 var(--ink), -3px -3px 0 var(--ink); -webkit-text-stroke: 0; letter-spacing: .5px; margin-bottom: 10px; }
+.page-title h1 { color: #fff; text-shadow: 0 3px 0 rgba(29,29,43,.28); letter-spacing: .5px; margin-bottom: 10px; }
 .page-title .lead { font-size: 1.2rem; color: var(--ink); background: rgba(255,255,255,.8); display: inline-block; padding: 8px 18px; border-radius: 14px; border: 3px solid var(--ink); margin: 0 0 6px; max-width: 800px; }
 
 /* ---------- buttons ---------- */
@@ -115,7 +116,7 @@ main { position: relative; z-index: 1; flex: 1; width: 100%; }
 .hero { padding: 40px 0 10px; }
 .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 36px; align-items: center; }
 .hero-logo { width: min(100%, 560px); display: block; filter: drop-shadow(0 6px 0 rgba(20,20,31,.35)); }
-.hero h1 { color: #fff; margin: 18px 0 8px; text-shadow: 0 4px 0 var(--ink), 3px 3px 0 var(--ink), -3px 3px 0 var(--ink), 3px -3px 0 var(--ink), -3px -3px 0 var(--ink); }
+.hero h1 { color: #fff; margin: 18px 0 8px; text-shadow: 0 3px 0 rgba(29,29,43,.28); }
 .hero .lead { font-size: 1.22rem; background: rgba(255,255,255,.85); padding: 12px 18px; border: 3px solid var(--ink); border-radius: 14px; }
 .badge-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 .badge { display: inline-block; background: var(--lav-1); border: 3px solid var(--ink); border-radius: 999px; padding: 2px 14px; font-weight: 700; font-size: .9rem; }
@@ -194,7 +195,7 @@ kbd { display: inline-block; min-width: 1.9em; text-align: center; padding: 1px 
 /* ---------- wiki layout ---------- */
 .wiki { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 28px; align-items: start; padding: 10px 0 20px; }
 .wiki-nav { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto; background: var(--lav-1); border: var(--outline); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 12px 16px; }
-.wiki-nav h4 { margin: 14px 8px 4px; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--lav-3); -webkit-text-stroke: .3px var(--ink); }
+.wiki-nav h4 { margin: 14px 8px 4px; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--lav-3); }
 .wiki-nav h4:first-of-type { margin-top: 4px; }
 .wiki-nav a { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); padding: 5px 10px; border-radius: 10px; font-weight: 500; font-size: .98rem; }
 .wiki-nav a:hover { background: #fff; }
@@ -311,6 +312,24 @@ body { overflow-x: clip; }
 .shot.missing > img, .shot.missing .dl { display: none; }
 .shot.missing .ph-inline { display: flex; }
 .asset .thumb img[src$=".gif"] { background: var(--lav-1); }
+
+/* headings and buttons use the game's font (Kingthings Clarity) */
+h1, h2, h3, .btn, .nav-cta, .cube-card h3 { font-family: 'Kingthings', 'Kanit', serif; font-weight: 700; letter-spacing: .01em; }
+h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); } h2 { font-size: 2rem; } h3 { font-size: 1.45rem; }
+.btn { font-size: 1.1rem; }
+/* screenshots: horizontal scroller, images fit the panel */
+.shots-scroll { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 18px; margin: 18px 0 6px; }
+.shots-scroll .shot { flex: 0 0 min(86%, 560px); scroll-snap-align: start; margin: 0; }
+.shots-scroll .shot img { aspect-ratio: 16 / 9; object-fit: cover; }
+.shots-scroll .placeholder { aspect-ratio: 16 / 9; min-height: 0; }
+.shots-scroll::-webkit-scrollbar { height: 12px; } .shots-scroll::-webkit-scrollbar-thumb { background: var(--lav-3); border-radius: 8px; border: 3px solid var(--paper); }
+/* cat card */
+.cat-card { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 30px; align-items: center; }
+.cat-photo { border: var(--outline); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transform: rotate(-2deg); background: #fff; }
+.cat-photo img { display: block; width: 100%; height: auto; }
+@media (max-width: 760px) { .cat-card { grid-template-columns: 1fr; } }
+.cube-ico, .big-ico { object-fit: contain; }
+.grid > * { min-width: 0; }
 
 /* Bar linking back to the Sherlocklini Games home page (the Cubalance site is part of it) */
 .home-bar { background: var(--ink); color: #efedd8; font-size: 14px; font-weight: 700; }
